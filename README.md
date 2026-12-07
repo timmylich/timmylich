@@ -1,10 +1,13 @@
 
-<h2 align="center">👋 Привет, я <a href="https://github.com/timmylich">timmylich</a></h2>
-<h3 align="center">Разработчик игровых серверов (SA-MP/Pawn), Android-приложений, веб-приложений и Telegram-ботов.</h3>
+<h2 align="center">🟢 Открыт к работе — принимаю заказы и предложения</h2>
+<h3 align="center"><a href="https://github.com/timmylich">timmylich</a> — Android (Kotlin) · Telegram-боты · Web · SA-MP/open.mp</h3>
 
-<p align="center">Разрабатываю игровые моды SA-MP/open.mp, нативные Android-приложения (Kotlin), веб-приложения и Telegram-ботов.<br>Опыт в разработке — 5 лет. Портфолио и кейсы ниже 👇</p>
+<p align="center">5 лет опыта. Рассматриваю <b>постоянную работу</b>, <b>проектную занятость</b> и <b>фриланс-заказы</b>.<br>Беру задачи от идеи до релиза: архитектура, разработка, деплой и поддержка. Портфолио и кейсы ниже 👇</p>
 
 <p align="center">
+  <a href="https://t.me/timmylich">
+    <img src="https://img.shields.io/badge/💼_Предложить_работу-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Предложить работу в Telegram">
+  </a>
   <a href="https://t.me/timmylich">
     <img src="https://img.shields.io/badge/📩_Заказать_разработку-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Заказать разработку в Telegram">
   </a>
@@ -68,11 +71,14 @@
 <li><b><a href="https://t.me/samp_monitoring_bot">SA:MP Monitoring</a></b> — Telegram-бот для отслеживания событий на SA:MP серверах <b>[ Aiogram ]</b></li>
 <li><b><a href="https://github.com/timmylich/gta-universal-tool">GTA Universal Tool</a></b> — Android-приложение для моддинга мобильной GTA SA и SA-MP клиентов: кэши текстур (texdb), архивы IMG, аудио, адаптация модов с ПК. Open-source замена TXD Tool и IMG Tool <b>[ Kotlin · Jetpack Compose ]</b></li>
 <li><b><a href="https://github.com/timmylich/wellness">Wellness</a></b> — офлайн трекер здоровья для Android: питание, вода, шаги, давление, состав тела, кладовая с E2E-шифрованием <b>[ Kotlin · Jetpack Compose · Supabase | <a href="https://timmylich.github.io/wellness/">WEB</a> ]</b></li>
+<li><b><a href="https://github.com/timmylich/shitmp3">shitmp3</a></b> — бесплатный музыкальный плеер для Android: Slowed × Reverb, загрузка из YouTube, Spotify, SoundCloud и VK, обрезка треков, караоке-тексты, Android Auto. Без рекламы и трекеров <b>[ Kotlin · Jetpack Compose · Media3 · yt-dlp ]</b></li>
 </ul></p>
 
 ---
 
-<h3 align="center">📫 Контакты и заказы</h3>
+<h3 align="center">📫 Контакты — вакансии, заказы, предложения</h3>
+
+<p align="center">Пишите в Telegram — отвечаю быстро. Открыт к собеседованиям и тестовым заданиям.</p>
 
 <p align="center">
   <a href="https://t.me/timmylich">
