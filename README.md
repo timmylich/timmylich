@@ -84,8 +84,8 @@
   <a href="https://t.me/timmylich">
     <img src="https://img.shields.io/badge/Telegram_(заказы)-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
   </a>
-  <a href="https://t.me/timmylich_portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Portfolio">
+  <a href="https://timmylich.notion.site/timmylich-43334997e54280fb9948dda47d4e6714">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://vk.com/timmylich">
     <img src="https://img.shields.io/badge/VKontakte-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VKontakte">
